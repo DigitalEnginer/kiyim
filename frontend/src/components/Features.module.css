@@ -1,0 +1,265 @@
+.section {
+  background: var(--primary);
+  padding: 100px 24px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* Left side */
+.header {
+  margin-bottom: 40px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -1px;
+  margin-bottom: 14px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.featureCard {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 18px 20px;
+  border-radius: 14px;
+  transition: background 0.2s ease;
+  cursor: default;
+}
+
+.featureCard:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.featureIcon {
+  width: 44px;
+  height: 44px;
+  background: rgba(233, 69, 96, 0.08);
+  border: 1px solid rgba(233, 69, 96, 0.18);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.featureText {
+  padding-top: 2px;
+}
+
+.featureTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.featureDesc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Right side - Phone mockup */
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phoneWrapper {
+  position: relative;
+}
+
+.phone {
+  width: 260px;
+  background: #0d0d1a;
+  border-radius: 36px;
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+.phoneScreen {
+  background: #13131f;
+  border-radius: 26px;
+  overflow: hidden;
+  padding: 16px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.appBarTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.appBarCount {
+  font-size: 11px;
+  color: var(--accent);
+  background: rgba(233, 69, 96, 0.12);
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.appTabs {
+  display: flex;
+  gap: 6px;
+}
+
+.tab {
+  font-size: 10px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.4);
+  padding: 4px 10px;
+  border-radius: 20px;
+  cursor: default;
+}
+
+.tabActive {
+  background: rgba(233, 69, 96, 0.15);
+  color: var(--accent);
+}
+
+.appGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.appCard {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.appCardImg {
+  height: 56px;
+  border-radius: 8px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.appCardLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.appCardCat {
+  font-size: 10px;
+  color: rgba(255,255,255,0.35);
+}
+
+.appOutfit {
+  background: rgba(233, 69, 96, 0.08);
+  border: 1px solid rgba(233, 69, 96, 0.2);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.outfitHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.outfitItems {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.outfitChip {
+  font-size: 10px;
+  color: rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 3px 9px;
+  border-radius: 20px;
+}
+
+.phoneGlow {
+  position: absolute;
+  inset: -40px;
+  background: radial-gradient(ellipse at center, rgba(233, 69, 96, 0.15), transparent 65%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    gap: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 72px 16px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .right {
+    order: -1;
+  }
+
+  .collage {
+    grid-template-rows: repeat(3, 100px);
+  }
+}
